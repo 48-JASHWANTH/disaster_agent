@@ -1,0 +1,7 @@
+requests
+pillow
+pandas
+tqdm
+openpyxl
+google-generativeai
+python-dotenv
